@@ -1,0 +1,24 @@
+﻿@page
+@model RazorCRUD.Pages.Employees.IndexModel
+@{
+}
+<h1>Employees</h1>
+    <p>
+    <a asp-page="Create" class="btn btn-primary">Create New</a>
+</p>
+    <table class="table">
+    <thead>
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.Employee[0].Name)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Employee[0].Position)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Employee[0].Office)
+            </th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
